@@ -1,15 +1,15 @@
 <div align="center">
 
-# Hi, I'm Muzzamal Razzaq Kayani 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c9cff,100:7ee3c3&height=200&section=header&text=Muzzamal%20Razzaq%20Kayani&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20AI%20%26%20Full-Stack%20Systems&descSize=18&descAlignY=58" width="100%"/>
 
-**Software Engineering student @ University of Kotli, AJK**
-
-Building AI-driven and full-stack systems — from intrusion-detection platforms to multi-tenant SaaS products.
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://muzzamal999.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muzammil-razzaq-kiani-3608a130b)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muzammilrazzaqk@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/muzammilrazzaqkianioffical)
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@kashmir3980)
+
+![Profile views](https://komarev.com/ghpvc/?username=Muzzamal999&color=7c9cff&style=flat-square&label=Profile+views)
+![Followers](https://img.shields.io/github/followers/Muzzamal999?style=flat-square&color=7ee3c3&label=Followers)
 
 </div>
 
@@ -21,6 +21,7 @@ Building AI-driven and full-stack systems — from intrusion-detection platforms
 - 🧠 Focused on **AI/ML systems**, **full-stack web apps**, and **backend architecture**
 - 🛠️ Comfortable across the stack: React/Next.js on the frontend, Node/NestJS/FastAPI/Flask on the backend
 - 📈 Currently building production-style projects: intrusion detection, LMS platforms, and multi-tenant SaaS
+- 🌐 See it all laid out, with live charts, at my **[portfolio site →](https://muzzamal999.github.io)**
 - 💬 Open to collaborating on AI, full-stack, and systems-design projects
 
 ---
@@ -82,23 +83,47 @@ Multi-tenant Point of Sale platform for a footwear retailer, built as four DDD-o
 A Domicile Management System for Azad Kashmir, digitizing domicile certificate requests and processing.
 `TypeScript`
 
+<div align="center">
+
+**[🌐 See the full breakdown with live charts on my portfolio →](https://muzzamal999.github.io)**
+
+</div>
+
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Muzzamal999&theme=tokyo-night&hide_border=true&area=true" />
+</p>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Muzzamal999&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muzzamal999&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muzzamal999&layout=donut&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Muzzamal999&theme=tokyonight&hide_border=true" />
 </p>
 
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Muzzamal999&theme=tokyonight&no-frame=true&column=4&margin-w=8&margin-h=8" />
+</p>
+
 ---
 
 <div align="center">
 
-📫 **Reach me:** muzammilrazzaqk@gmail.com &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/muzammil-razzaq-kiani-3608a130b)
+<!--SNAKE_START-->
+<img src="https://raw.githubusercontent.com/Muzzamal999/Muzzamal999/output/github-contribution-grid-snake-dark.svg" width="100%" alt="contribution snake animation"/>
+<!--SNAKE_END-->
+
+</div>
+
+---
+
+<div align="center">
+
+📫 **Reach me:** muzammilrazzaqk@gmail.com &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/muzammil-razzaq-kiani-3608a130b) &nbsp;|&nbsp; [Portfolio](https://muzzamal999.github.io)
 
 </div>
