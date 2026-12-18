@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c9cff,100:7ee3c3&height=200&section=header&text=Muzzamal%20Razzaq%20Kayani&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20AI%20%26%20Full-Stack%20Systems&descSize=18&descAlignY=58" width="100%"/>
+# Hi, I'm Muzzamal Razzaq Kayani 👋
+
+**Software Engineering student @ University of Kotli, AJK**
+
+Building AI-driven and full-stack systems — from intrusion-detection platforms to multi-tenant SaaS products.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://muzzamal999.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muzammil-razzaq-kiani-3608a130b)
@@ -94,20 +98,12 @@ A Domicile Management System for Azad Kashmir, digitizing domicile certificate r
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Muzzamal999&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Muzzamal999&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muzzamal999&layout=donut&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Muzzamal999&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Muzzamal999&theme=tokyonight&no-frame=true&column=4&margin-w=8&margin-h=8" />
 </p>
 
 ---
